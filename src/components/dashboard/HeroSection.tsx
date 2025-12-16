@@ -5,7 +5,7 @@ import Button from "../ui/button";
 
 export function HeroSection() {
     return (
-        <div className="relative w-full overflow-hidden rounded-3xl bg-slate-900 text-white h-[427px]">
+        <div className="relative w-full overflow-hidden rounded-3xl bg-slate-900 text-white min-h-[427px] md:h-[427px]">
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/images/Fundamentals.png"
@@ -21,13 +21,13 @@ export function HeroSection() {
                 <h2 className="mb-2 text-4xl font-bold tracking-tight md:text-5xl p-[28px]">The QB Fundamentals</h2>
 
                 <div
-                    className="grid gap-4 md:grid-cols-4 items-end p-[28px] pt-0"
+                    className="grid gap-4 grid-cols-1 md:grid-cols-4 items-end p-4 md:p-[28px] pt-0"
                     style={{
                         background: "linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 1))"
                     }}
                 >
-                    <div className="col-span-3 flex items-end gap-4">
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[18%]">
+                    <div className="col-span-1 md:col-span-3 grid grid-cols-2 md:flex items-end gap-2 md:gap-4">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 basis-full md:basis-[18%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Users className="h-5 w-5" />
                             </div>
@@ -42,7 +42,7 @@ export function HeroSection() {
                             </div>
                         </div>
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[26%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 basis-full md:basis-[26%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Trophy className="h-5 w-5" />
                             </div>
@@ -53,7 +53,7 @@ export function HeroSection() {
                         </div>
 
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[28%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-full md:basis-[28%]">
                             <div>
                                 <p className="text-xs font-medium text-[#141B34]">Consistency Score</p>
                                 <p className="text-[10px] text-[#141B34]/80">last 30 days</p>
@@ -65,7 +65,7 @@ export function HeroSection() {
                         </div>
 
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[28%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-full md:basis-[28%]">
                             <div>
                                 <p className="text-xs font-medium text-[#141B34]">Weekly Progress</p>
                             </div>
@@ -101,9 +101,7 @@ export function HeroSection() {
                                 <div key={i} className="flex flex-col items-center gap-1">
                                     <span className="text-[10px] text-[#141B34]/80">{day}</span>
                                     {i < 4 ? (
-                                        <div className="h-6 w-6 rounded-full bg-linear-to-b from-[#7180DF] to-[#2C49FF] flex items-center justify-center">
-                                            <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>
-                                        </div>
+                                        <Image src="/icons/Check.png" width={24} height={24} alt="Continue" />
                                     ) : (
                                         <span className="text-[10px] font-medium text-[#141B34]/80 h-6 w-6 flex items-center justify-center">{23 + i}</span>
                                     )}

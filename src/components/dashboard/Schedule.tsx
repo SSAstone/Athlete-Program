@@ -61,11 +61,34 @@ export function Schedule() {
                 {days.map((item) => (
                     <button
                         key={item.date}
-                        className={`flex flex-1 flex-col hover:bg-white items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] }`}
+                        className={`flex relative flex-1 flex-col hover:bg-white items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] ${item.active ? 'bg-white shadow-[0px_4px_15.7px_0px_#B2CCFF82]' : ''}`}
                     >
                         <span className="text-lg text-[#141B34]">{item.day}</span>
                         <span className="mt-0.5 text-xs text-[#141B34]/80">{item.date}</span>
-                        {item.active && <div className="mt-2 h-1 w-1 rounded-full bg-blue-600"></div>}
+                        {item.active && <div className="mt-2 rounded-full" style={{
+                            borderRadius: '32px',
+                            borderTop: '0.5px solid #68B0EA',
+                            background: 'linear-gradient(177deg, #5C8FF7 10.06%, #276AEE 62.94%)',
+                            boxShadow: '0 2px 4px 0 rgba(39, 106, 238, 0.60)',
+                            position: 'absolute',
+                            right: '17.715px',
+                            top: '10px',
+                            width: '6px',
+                            height: '6px',
+                            aspectRatio: '1/1'
+                        }}></div>}
+                        {item.hasTask && !item.active && <div className="rounded-full" style={{
+                            width: '6px',
+                            height: '6px',
+                            aspectRatio: '1/1',
+                            position: 'absolute',
+                            right: '13.858px',
+                            top: '9px',
+                            borderRadius: '4px',
+                            borderTop: '1px solid #EAB468',
+                            background: 'linear-gradient(177deg, #F7E75C 10.06%, #CC7B1F 62.94%)',
+                            boxShadow: '0 2px 4px 0 #EAB468'
+                        }}></div>}
                     </button>
                 ))}
             </div>
