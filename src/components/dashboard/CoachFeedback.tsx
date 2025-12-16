@@ -17,7 +17,7 @@ const feedbacks = [
         coach: "Coach Sarah",
         time: "3h ago",
         message:
-            "Your squat form is looking much better! 🏋️ Stay focused on technique each rep. Keep it up—you're building real strength! 🔥",
+            "Your squat form is looking much better! 🏋️ Stay focused on technique each rep.",
         rating: 4.5,
         avatar: "/images/Coach.png",
     },
@@ -26,7 +26,7 @@ const feedbacks = [
         coach: "Coach Sarah",
         time: "4h ago",
         message:
-            "Solid improvement on your squat technique! Each rep looks more confident. Keep driving forward—you're doing great! 🚀",
+            "Solid improvement on your squat technique! Each rep looks more confident.",
         rating: 6,
         avatar: "/images/Coach.png",
     },
@@ -35,7 +35,7 @@ const feedbacks = [
 
 export function CoachFeedback() {
     return (
-        <div className="card">
+        <div className="card pb-0">
             <div className="mb-4 flex items-center justify-between">
                 <h3 className="section-title">Coach Feedback</h3>
                 <Button>
@@ -43,7 +43,7 @@ export function CoachFeedback() {
                 </Button>
             </div>
 
-            <div className="space-y-4">
+            <div className="space-y-2">
                 {feedbacks.map((feedback) => (
                     <div key={feedback.id} className="rounded-xl bg-[#FFFFFF6B] p-4">
                         <div className="flex items-start gap-4">

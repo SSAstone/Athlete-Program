@@ -113,7 +113,7 @@ export function Schedule() {
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-2 text-sm text-[#141B34]/80">
-                                    <PointBadge type={task.status.type === "complete" ? "success" : task.status.type === "due" ? "warning" : "success"} />
+                                    <PointBadge type={task.status.type === "complete" ? "success" : task.status.type === "time" ? "warning" : "success"} />
                                     <p className="text-[12px]">{task.team.name}</p>
                                 </div>
                             </div>

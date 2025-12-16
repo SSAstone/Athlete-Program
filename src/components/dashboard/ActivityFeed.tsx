@@ -32,8 +32,8 @@ const activities = [
 
 export function ActivityFeed() {
     return (
-        <div className="card">
-            <div className="mb-6 flex items-center justify-between">
+        <div className="card pb-0">
+            <div className="mb-4 flex items-center justify-between">
                 <h3 className="section-title flex items-center">
                     Recent Activity
                     <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
