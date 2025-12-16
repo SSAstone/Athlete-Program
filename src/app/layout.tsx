@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { Sidebar } from "@/components/layout/Sidebar";
-import { Topbar } from "@/components/dashboard/Topbar";
+import { Topbar } from "@/components/layout/Topbar";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 

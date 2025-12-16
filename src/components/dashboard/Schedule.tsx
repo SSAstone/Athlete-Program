@@ -1,6 +1,7 @@
 import { Calendar, Clock, Play, Upload } from "lucide-react";
 import Button from "../ui/button";
 import { PointBadge } from "../ui/point";
+import Image from "next/image";
 
 const days = [
     { day: 'Sun', date: '3/11' },
@@ -113,16 +114,14 @@ export function Schedule() {
                                 <p className="text-[12px]">{task.status.text}</p>
                             </div>
                             <Button
-                                className={`flex items-center gap-2 ${task.status.type === "complete" ? "from-[#DDDDDD] to-[#919893]" : ""}`}
+                                className={`flex items-center border-0 gap-2 ${task.status.type === "complete" ? "from-[#DDDDDD] to-[#919893]" : ""}`}
                                 style={task.status.type === "complete" ? {
                                     borderImageSource: 'linear-gradient(90deg, #CACACA 13.08%, #D8D8D8 48.25%, #CACACA 86.05%)',
                                 } : undefined}
                             >
                                 {task.action.icon === "upload" && <Upload className="h-4 w-4" />}
                                 {task.action.icon === "clock" && (
-                                    <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 20 20">
-                                        <path d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" />
-                                    </svg>
+                                    <Image src="/icons/notification.png" alt="Play" className="h-[16px] w-[16px]" width={16} height={16} />
                                 )}
                                 {task.action.icon === "play" && <Play className="h-3.5 w-3.5 fill-white" />}
                                 {task.action.label}

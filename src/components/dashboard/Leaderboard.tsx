@@ -85,9 +85,8 @@ export const Leaderboard = () => {
                     {leaderboardPlayers
                         .filter((player) => player.isPodium)
                         .sort((a, b) => {
-                            if (a.rank === 1) return -1
-                            if (b.rank === 1) return 1
-                            return a.rank - b.rank
+                            const order = [2, 1, 3]
+                            return order.indexOf(a.rank) - order.indexOf(b.rank)
                         })
                         .map((player, index) => {
                             const positions = [
@@ -122,9 +121,9 @@ export const Leaderboard = () => {
 
                                         </div>
                                     </div>
-                                    {index !== 1 && <div className="absolute z-30 -right-3 -top-3">
+                                    {<div className={`absolute z-30 ${index === 1 ? '-right-3 -top-3' : '-right-3 top-10'}`}>
                                         <Image
-                                            src={`/images/rank-${index + 1}.png`}
+                                            src={`/images/rank-${player.rank}.png`}
                                             alt="Medal"
                                             width={38}
                                             height={52}

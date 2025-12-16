@@ -63,7 +63,7 @@ export default function Announcements() {
             </div>
 
             <div className="space-y-3 px-6 pb-6">
-                {announcements.map((announcement) => (
+                {announcements.map((announcement, i) => (
                     <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5">
                         <div className="mb-4 flex items-start justify-between">
                             <div className="flex items-center gap-3">
@@ -82,14 +82,14 @@ export default function Announcements() {
                                     <span className="text-sm text-gray-500">{announcement.timestamp}</span>
                                 </div>
                             </div>
-                            <div className="flex items-center gap-2">
+                            {i != 0 && <div className="flex items-center gap-2">
                                 <button className="rounded-lg p-2 hover:bg-gray-100">
                                     <Share2 className="h-5 w-5 text-blue-600" />
                                 </button>
                                 <button className="rounded-lg p-2 hover:bg-gray-100">
                                     <MoreVertical className="h-5 w-5 text-gray-600" />
                                 </button>
-                            </div>
+                            </div>}
                         </div>
 
                         <div>
