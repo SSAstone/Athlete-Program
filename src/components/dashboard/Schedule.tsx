@@ -68,6 +68,7 @@ export function Schedule() {
                         {item.active && <div className="mt-2 rounded-full" style={{
                             borderRadius: '32px',
                             borderTop: '0.5px solid #68B0EA',
+                            backgroundColor: '#fffff',
                             background: 'linear-gradient(177deg, #5C8FF7 10.06%, #276AEE 62.94%)',
                             boxShadow: '0 2px 4px 0 rgba(39, 106, 238, 0.60)',
                             position: 'absolute',

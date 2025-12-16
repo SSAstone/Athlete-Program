@@ -193,7 +193,7 @@ export const Leaderboard = () => {
                                 )}
                             </div>
                             <div className="flex-1">
-                                <h4 className="text-base font-semibold text-[#141B34]">{player.name}</h4>
+                                <h4 className="title-text">{player.name}</h4>
                                 <p className="text-sm text-[#141B34]/70">{player.points}</p>
                             </div>
                         </div>

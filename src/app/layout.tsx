@@ -19,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} font-sans antialiased bg-background text-foreground flex flex-col min-h-screen`}>
-        <div className="w-full max-w-[1480px] mx-auto flex flex-col min-h-screen">
+        <div className="w-full max-w-[1440px] mx-auto flex flex-col min-h-screen">
           <Topbar />
           <div className="flex flex-1 bg-background font-sans text-slate-900 gap-x-6">
             <Sidebar />

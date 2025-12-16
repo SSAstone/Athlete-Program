@@ -15,7 +15,7 @@ const announcements = [
                 { text: "COACH MCCULLUM", url: "#" },
             ],
             description: "Live video session",
-            image: "/images/img.png",
+            image: "/images/Img.png",
         },
         interactions: {
             likes: 20,
@@ -38,7 +38,7 @@ const announcements = [
             title: "Casual Ride!",
             description:
                 "Join us for our Friday morning casual bike ride around central park! We will meet you all @6AM EST\nnear Great Lawn Softball Field 7!",
-            map: "/images/img.png",
+            map: "/images/Img.png",
         },
         interactions: {
             likes: 0,
@@ -55,7 +55,7 @@ import Image from 'next/image'
 export default function Announcements() {
     return (
         <div className="card p-0">
-            <div className="mb-6 flex items-center justify-between bg-white/80 px-6 py-5 rounded-t-2xl">
+            <div className="mb-6 flex items-center justify-between bg-white/50 px-6 py-5 rounded-t-2xl">
                 <h2 className="section-title">Announcements preview</h2>
                 <Button>
                     View More

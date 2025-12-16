@@ -100,7 +100,23 @@
   }
 
   .section-title {
-    @apply text-[20px] font-semibold text-[#141B34];
+    color: var(--text-color-black-100, #141B34);
+    font-family: Inter;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: var(--xl, 20px);
+    /* 100% */
+  }
+
+  .title-text {
+    color: #000;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 130%;
+    /* 18.2px */
   }
 
   .card {

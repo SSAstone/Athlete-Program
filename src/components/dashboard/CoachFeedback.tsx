@@ -57,7 +57,7 @@ export function CoachFeedback() {
                             <div className="flex-1">
                                 <div className="flex items-center justify-between">
                                     <div>
-                                        <h3 className="font-semibold text-[#141B34]">{feedback.coach}</h3>
+                                        <h3 className="title-text">{feedback.coach}</h3>
                                         <p className="text-sm text-[#141B34]/70">{feedback.time}</p>
                                     </div>
                                     <div className="flex gap-1">

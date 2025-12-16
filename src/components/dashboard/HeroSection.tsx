@@ -26,7 +26,7 @@ export function HeroSection() {
                         background: "linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 1))"
                     }}
                 >
-                    <div className="col-span-1 md:col-span-3 grid grid-cols-2 md:flex items-end gap-2 md:gap-4">
+                    <div className="col-span-1 md:col-span-3 grid grid-cols-2 md:flex items-end gap-2 md:gap-1 ">
                         <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 basis-full md:basis-[18%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Users className="h-5 w-5" />

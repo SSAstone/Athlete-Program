@@ -34,7 +34,7 @@ export function ActivityFeed() {
     return (
         <div className="card">
             <div className="mb-6 flex items-center justify-between">
-                <h3 className="section-title">
+                <h3 className="section-title flex items-center">
                     Recent Activity
                     <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
                         <span className="mx-1.5 h-1.5 w-1.5 rounded-full bg-[#F20004] animate-pulse" /> LIVE
@@ -59,7 +59,7 @@ export function ActivityFeed() {
                             </div>
                             <div className="flex-1 space-y-2">
                                 <div className="flex items-center justify-between">
-                                    <p className="text-sm text-[#141B34]">
+                                    <p className="title-text">
                                         <span className="font-semibold">{activity.user} {activity.hasButton ? activity.action : activity.action}</span>
                                     </p>
                                     <span className="text-xs text-[#2C4AFF] flex-shrink-0">{activity.time} </span>
