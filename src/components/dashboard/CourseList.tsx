@@ -56,7 +56,7 @@ export function CourseList() {
                             </div>
                         </div>
                         <div className="mt-4">
-                            <h3 className="mb-3 text-[14px] font-medium text-[#141B34]">{course.title}</h3>
+                            <h3 className="mb-[2px] line-clamp-2 text-[14px] font-medium text-[#141B34] min-h-[42px]">{course.title}</h3>
                             <div className="mb-3 h-[7px] w-full overflow-hidden rounded-full bg-[#C4D4FD]">
                                 <div
                                     className="h-full rounded-full bg-linear-to-r from-[#7180DF] to-[#2C49FF]"
