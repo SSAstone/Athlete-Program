@@ -3,7 +3,7 @@ const leaderboardPlayers = [
         rank: 2,
         name: "Cameron C.",
         points: 293,
-        avatar: "/images/Avatar.png",
+        avatar: "/images/a.png",
         isPodium: true,
         podiumColor: "silver",
     },
@@ -11,7 +11,7 @@ const leaderboardPlayers = [
         rank: 1,
         name: "Marcus Williams",
         points: 327,
-        avatar: "/images/Avatar.png",
+        avatar: "/images/a.png",
         isPodium: true,
         podiumColor: "blue",
     },
@@ -19,7 +19,7 @@ const leaderboardPlayers = [
         rank: 3,
         name: "Cameron C.",
         points: 231,
-        avatar: "/images/Avatar.png",
+        avatar: "/images/a.png",
         isPodium: true,
         podiumColor: "orange",
     },
@@ -68,7 +68,7 @@ export const Leaderboard = () => {
                 </Button>
             </div>
 
-            <div className="relative rounded-2xl bg-[#FFFFFFA8] px-8 pb-8 pt-6">
+            <div className="relative rounded-2xl bg-[#FFFFFFA8] px-8 pb-8 pt-6 h-[390px]">
                 <div className="absolute inset-0 z-0  rounded-2xl">
                     <Image
                         src="/images/shadow.png"
@@ -81,7 +81,7 @@ export const Leaderboard = () => {
                 <div className="mb-8 text-center">
                     <h3 className="text-lg font-semibold text-gray-900">Jan 2025</h3>
                 </div>
-                <div className="mb-8 flex items-end justify-center gap-4">
+                <div className="mb-8 flex items-center justify-around gap-4">
                     {leaderboardPlayers
                         .filter((player) => player.isPodium)
                         .sort((a, b) => {
@@ -92,52 +92,55 @@ export const Leaderboard = () => {
                         })
                         .map((player, index) => {
                             const positions = [
-                                { order: 2, height: "h-44", imageSize: "h-24 w-24", labelHeight: "h-16" },
-                                { order: 1, height: "h-56", imageSize: "h-28 w-28", labelHeight: "h-20" },
-                                { order: 3, height: "h-40", imageSize: "h-24 w-24", labelHeight: "h-16" },
+                                { order: 2, height: "h-[110px]", imageSize: "h-[110px] w-[96px]", labelHeight: "h-16" },
+                                { order: 1, height: "h-[121px]", imageSize: "h-[140px] w-[121px]", labelHeight: "h-20" },
+                                { order: 3, height: "h-[110px]", imageSize: "h-[110px] w-[96px]", labelHeight: "h-16" },
                             ]
                             const position = positions[index]
-                            const borderColor =
-                                player.podiumColor === "blue"
-                                    ? "border-blue-500"
-                                    : player.podiumColor === "orange"
-                                        ? "border-orange-500"
-                                        : "border-gray-400"
-                            const bgColor =
-                                player.podiumColor === "blue"
-                                    ? "bg-blue-500"
-                                    : player.podiumColor === "orange"
-                                        ? "bg-orange-500"
-                                        : "bg-gray-400"
-                            const textColor = player.rank === 1 ? "text-blue-600" : "text-gray-900"
 
                             return (
-                                <div key={player.rank} className="relative flex flex-col items-center">
-                                    {/* Medal/Trophy Icon */}
-                                    <div className="absolute -top-3 right-0 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md">
-                                        <span className="text-lg">{player.rank === 1 ? "🏆" : player.rank === 2 ? "🥈" : "🥉"}</span>
-                                    </div>
+                                <div className="relative">
 
-                                    {/* Player Image */}
-                                    <div
-                                        className={`relative mb-3 overflow-hidden rounded-2xl border-4 ${borderColor} ${position.imageSize}`}
-                                    >
-                                        <img
-                                            src={player.avatar || "/placeholder.svg"}
+                                    <div key={player.rank} className="relative z-20 flex flex-col items-center justify-center bg-linear-to-b from-[#BBBBBB6B] to-[#555555] rounded-[8px] py-2 px-[6px]">
+                                        <div className="flex flex-col items-center justify-center silver-card rounded-xl p-px">
+                                            <div
+                                                className={`relative mb-3 overflow-hidden rounded-2xl`}
+                                            >
+                                                <Image
+                                                    src={player.avatar || "/placeholder.svg"}
+                                                    alt={player.name}
+                                                    width={140}
+                                                    height={121}
+                                                    className={`object-cover ${position.imageSize}`}
+                                                />
+                                            </div>
+                                            {index !== 1 && <div className="w-[96px]">
+                                                <h3 className="text-lg font-semibold text-gray-900 line-clamp-1">{player.name}</h3>
+                                            </div>}
+
+                                        </div>
+                                    </div>
+                                    {index === 1 && <div className="points-badge absolute z-30 left-1/2 -bottom-12 -translate-x-1/2 px-2.5 py-1.5 rounded-full text-white text-[18px] font-bold">
+                                        {player.points}
+                                    </div>}
+                                    {index === 1 && <div className="absolute z-10 left-1/2 -bottom-12 -translate-x-1/2 h-[209px] w-[153px]">
+                                        <Image
+                                            src={"/images/Rectangle-2.png"}
                                             alt={player.name}
-                                            className="h-full w-full object-cover"
+                                            width={153}
+                                            height={209}
+                                            className={`object-cover h-[209px] w-[153px]`}
                                         />
-                                    </div>
-
-                                    {/* Podium */}
-                                    <div className={`relative w-32 ${position.height} rounded-t-2xl ${bgColor} shadow-lg`}>
-                                        <div className={`flex ${position.labelHeight} items-center justify-center`}>
-                                            <span className="text-2xl font-bold text-white">{player.points}</span>
-                                        </div>
-                                        <div className="absolute inset-x-0 bottom-0 rounded-b-2xl bg-white px-3 py-2">
-                                            <p className={`text-center text-sm font-semibold ${textColor}`}>{player.name}</p>
-                                        </div>
-                                    </div>
+                                    </div>}
+                                    {index === 1 && <div className="absolute -bottom-36 left-1/2 -translate-x-1/2 h-[212px] w-[102px]">
+                                        <Image
+                                            src={"/images/Rectangle.png"}
+                                            alt={player.name}
+                                            width={102}
+                                            height={212}
+                                            className={`object-cover h-[212px] w-[102px]`}
+                                        />
+                                    </div>}
                                 </div>
                             )
                         })}

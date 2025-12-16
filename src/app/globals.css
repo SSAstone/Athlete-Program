@@ -106,4 +106,18 @@
   .card {
     @apply bg-white/30 p-5 rounded-2xl border border-white;
   }
+
+  .silver-card {
+    background: linear-gradient(95.47deg, #717171 -0.22%, #7B7B7B 10.66%, #CBCBCB 26.65%, #D1D1D1 78.95%, #818181 93%, #9B9B9B 97.24%),
+      linear-gradient(0deg, rgba(231, 230, 230, 0.55), rgba(231, 230, 230, 0.55));
+    border: 1px solid;
+    border-image-source: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 99.92%);
+    /* border-image-slice: 1; */
+  }
+
+  .points-badge {
+    background: linear-gradient(90deg, #68B0EA 13.08%, #9DD0FD 48.25%, #68B0EA 86.05%);
+    border: 1px solid;
+    border-image-source: linear-gradient(180deg, #FFFFFF 0%, #3E71D4 100%);
+  }
 }
