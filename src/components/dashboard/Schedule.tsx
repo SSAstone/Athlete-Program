@@ -60,7 +60,7 @@ export function Schedule() {
                 {days.map((item) => (
                     <button
                         key={item.date}
-                        className={`flex flex-1 flex-col items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white}`}
+                        className={`flex flex-1 flex-col hover:bg-white items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] }`}
                     >
                         <span className="text-lg text-[#141B34]">{item.day}</span>
                         <span className="mt-0.5 text-xs text-[#141B34]/80">{item.date}</span>

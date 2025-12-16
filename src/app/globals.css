@@ -120,4 +120,22 @@
     border: 1px solid;
     border-image-source: linear-gradient(180deg, #FFFFFF 0%, #3E71D4 100%);
   }
+
+  .rank-2 {
+    @apply bg-linear-to-b from-[#BBBBBB]/42 to-[#555555];
+  }
+
+  .rank-3 {
+    @apply bg-linear-to-b from-[#E97929]/42 to-[#E97929];
+  }
+
+  .rank-1 {
+    @apply bg-linear-to-b from-[#5C8FF7] to-[#276AEE];
+  }
+
+  .gold-card {
+    background: linear-gradient(95.46deg, #D6600B 2.8%, #F58C41 21.86%, #FBCFB0 38.72%, #F59047 57.67%, #FBD0B1 70.65%, #F58B40 87.39%, #F58B40 104.89%);
+    border: 1px solid;
+    border-image-source: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0) 99.92%);
+  }
 }

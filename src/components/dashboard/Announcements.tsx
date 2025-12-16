@@ -54,17 +54,17 @@ import Image from 'next/image'
 
 export default function Announcements() {
     return (
-        <div className="card">
-            <div className="mb-6 flex items-center justify-between">
+        <div className="card p-0">
+            <div className="mb-6 flex items-center justify-between bg-white/80 px-6 py-5 rounded-t-2xl">
                 <h2 className="section-title">Announcements preview</h2>
                 <Button>
                     View More
                 </Button>
             </div>
 
-            <div className="space-y-3">
+            <div className="space-y-3 px-6">
                 {announcements.map((announcement) => (
-                    <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5 shadow-sm">
+                    <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5">
                         <div className="mb-4 flex items-start justify-between">
                             <div className="flex items-center gap-3">
                                 <Image
@@ -96,7 +96,7 @@ export default function Announcements() {
                             <h3 className="mb-2 text-[20px] font-semibold text-[#0F1419]">{announcement.content.title}</h3>
 
                             {announcement.content.links && (
-                                <p className="mb-4 text-[16px] text-gray-900">
+                                <p className="mb-4 text-[16px] text-[#0F1419]">
                                     {announcement.content.links.map((link: any, idx: any) => (
                                         <span key={idx}>
                                             <a href={link.url} className="font-medium text-blue-600 hover:underline">
@@ -139,15 +139,15 @@ export default function Announcements() {
                         <div className="flex items-center justify-between">
                             <div className="flex items-center gap-3">
                                 {announcement.actions?.primary && (
-                                    <button className="flex items-center gap-2 rounded-full bg-red-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-red-700">
-                                        <div className="flex h-5 w-5 items-center justify-center rounded-full bg-white/20">
-                                            <Play className="ml-0.5 h-3 w-3 fill-white" />
+                                    <Button className="flex items-center gap-2 rounded-2xl bg-linear-to-b from-[#FF6565] to-[#EC4213] text-white transition-colors border-0">
+                                        <div className="flex p-1 items-center justify-center rounded-full bg-white/20">
+                                            <Play className="h-3 w-3 fill-white" />
                                         </div>
                                         {announcement.actions.primary.label}
-                                    </button>
+                                    </Button>
                                 )}
                                 {announcement.actions?.secondary && (
-                                    <button className="flex items-center gap-2 rounded-full bg-blue-50 px-5 py-2.5 text-sm font-medium text-blue-600 transition-colors hover:bg-blue-100">
+                                    <button className="flex items-center  rounded-2xl bg-[#457FF326] text-[#457FF3]  px-[20px] py-[12px] gap-2 text-[10px] transition-colors border-0">
                                         <Calendar className="h-4 w-4" />
                                         {announcement.actions.secondary.label}
                                     </button>

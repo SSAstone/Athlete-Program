@@ -32,46 +32,46 @@ export function HeroSection() {
                                 <Users className="h-5 w-5" />
                             </div>
                             <div>
-                                <p className="text-xs font-medium text-slate-500">Total Athletes</p>
+                                <p className="text-xs font-medium text-[#141B34]">Total Athletes</p>
                                 <div className="flex items-center gap-2">
-                                    <span className="text-xl font-bold">65</span>
+                                    <span className="text-xl font-bold text-[#141B34]">65</span>
                                     <span className="text-xs font-semibold text-green-500 flex items-center">
                                         +12 <TrendingUp className="h-3 w-3 ml-0.5" />
                                     </span>
                                 </div>
                             </div>
                         </div>
-                        {/* Stat Card 2 */}
+
                         <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[25%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Trophy className="h-5 w-5" />
                             </div>
                             <div>
-                                <p className="text-xs font-medium text-slate-500">Projected Ranking</p>
-                                <span className="text-xl font-bold">#5</span>
+                                <p className="text-xs font-medium text-[#141B34]">Projected Ranking</p>
+                                <span className="text-xl font-bold text-[#141B34]">#5</span>
                             </div>
                         </div>
 
-                        {/* Stat Card 3 */}
+
                         <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[30%]">
                             <div>
-                                <p className="text-xs font-medium text-slate-500">Consistency Score</p>
-                                <p className="text-[10px] text-slate-400">last 30 days</p>
+                                <p className="text-xs font-medium text-[#141B34]">Consistency Score</p>
+                                <p className="text-[10px] text-[#141B34]/80">last 30 days</p>
                             </div>
 
                             <div className="relative h-12 w-12 flex items-center justify-center">
-                                <CircularProgress percentage={35} />
+                                <CircularProgress percentage={35} fill="#276AEE" />
                             </div>
                         </div>
 
-                        {/* Stat Card 4 */}
+
                         <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[30%]">
                             <div>
-                                <p className="text-xs font-medium text-slate-500">Weekly Progress</p>
+                                <p className="text-xs font-medium text-[#141B34]">Weekly Progress</p>
                             </div>
-                            {/* Radial Progress Placeholder */}
-                            <div className="relative h-12 w-12 flex items-center justify-center rounded-full border-4 border-green-100 border-t-green-500">
-                                <span className="text-xs font-bold text-green-600">35%</span>
+
+                            <div className="relative h-12 w-12 flex items-center justify-center">
+                                <CircularProgress percentage={55} fill="#12D85B" />
                             </div>
                         </div>
                     </div>
@@ -96,16 +96,16 @@ export function HeroSection() {
                             <h1 className="text-[28px] font-semibold leading-[75%]">12 Days</h1>
                             <p className="text-[10px] text-[#141B34]/80 leading-0 inline-block">Next milestone: 15 days</p>
                         </div>
-                        <div className="flex justify-between">
+                        <div className="flex items-center  justify-between">
                             {['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((day, i) => (
                                 <div key={i} className="flex flex-col items-center gap-1">
-                                    <span className="text-[10px] text-slate-400">{day}</span>
+                                    <span className="text-[10px] text-[#141B34]/80">{day}</span>
                                     {i < 4 ? (
-                                        <div className="h-5 w-5 rounded-full bg-blue-500 flex items-center justify-center">
+                                        <div className="h-6 w-6 rounded-full bg-linear-to-b from-[#7180DF] to-[#2C49FF] flex items-center justify-center">
                                             <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>
                                         </div>
                                     ) : (
-                                        <span className="text-[10px] font-medium text-[#141B34]/80">{23 + i}</span>
+                                        <span className="text-[10px] font-medium text-[#141B34]/80 h-6 w-6 flex items-center justify-center">{23 + i}</span>
                                     )}
                                 </div>
                             ))}
