@@ -62,7 +62,7 @@ export default function Announcements() {
                 </Button>
             </div>
 
-            <div className="space-y-3 px-6">
+            <div className="space-y-3 px-6 pb-6">
                 {announcements.map((announcement) => (
                     <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5">
                         <div className="mb-4 flex items-start justify-between">

@@ -122,6 +122,14 @@ export const Leaderboard = () => {
 
                                         </div>
                                     </div>
+                                    {index !== 1 && <div className="absolute z-30 -right-3 -top-3">
+                                        <Image
+                                            src={`/images/rank-${index + 1}.png`}
+                                            alt="Medal"
+                                            width={38}
+                                            height={52}
+                                        />
+                                    </div>}
                                     {index === 1 && <div className="absolute z-30 left-1/2 -bottom-28 -translate-x-1/2 text-center">
                                         <p className=' points-badge px-2.5 py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2'>
                                             {player.points}

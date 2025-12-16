@@ -4,10 +4,10 @@ import Image from "next/image";
 
 export function Topbar() {
     return (
-        <header >
+        <header>
             <div className="flex items-center w-full">
-                <div className="w-8 h-6">
-                    <Image src="/icons/Asset.png" alt="Logo" width={100} height={100} />
+                <div className="mx-[18px]">
+                    <Image src="/icons/Asset.png" className="w-8 h-6" alt="Logo" width={100} height={100} />
                 </div>
                 <div className="flex h-20 items-center justify-between px-8 bg-none w-full">
                     <div>
@@ -19,11 +19,11 @@ export function Topbar() {
                         </div>
                     </div>
 
-                    <div className="flex items-center gap-6 bg-#FFFFFF/30">
-                        <div className="relative w-96">
+                    <div className="flex items-center gap-6">
+                        <div className="relative w-96 bg-[#FFFFFF4D]">
                             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                             <Input
-                                className="h-12 w-full border-none bg-blue-50/50 pl-10 text-sm placeholder:text-slate-500 focus-visible:ring-1 focus-visible:ring-blue-200"
+                                className="h-12 w-full border-none pl-10  bg-[#FFFFFF4D] text-sm placeholder:text-slate-500 focus-visible:ring-1 focus-visible:ring-blue-200"
                                 placeholder="Search"
                             />
                         </div>

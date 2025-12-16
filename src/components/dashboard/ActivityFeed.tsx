@@ -1,4 +1,4 @@
-import { CheckCircle2, MoreHorizontal, Settings2 } from "lucide-react";
+import { SlidersVertical } from "lucide-react";
 import Image from "next/image";
 import Button from "../ui/button";
 
@@ -36,13 +36,13 @@ export function ActivityFeed() {
             <div className="mb-6 flex items-center justify-between">
                 <h3 className="section-title">
                     Recent Activity
-                    <span className="inline-flex items-center rounded-full bg-red-100 px-2 py-0.5 text-[10px] font-bold text-red-600">
-                        <span className="mr-1 h-1.5 w-1.5 rounded-full bg-red-600 animate-pulse" /> LIVE
+                    <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
+                        <span className="mx-1.5 h-1.5 w-1.5 rounded-full bg-[#F20004] animate-pulse" /> LIVE
                     </span>
                 </h3>
                 <div className="flex gap-[18px]">
                     <button className="bg-white p-3 rounded-full">
-                        <Settings2 className="h-4 w-4 text-slate-600" />
+                        <SlidersVertical className="h-4 w-4 text-slate-600" />
                     </button>
                     <Button>
                         View More
@@ -62,7 +62,7 @@ export function ActivityFeed() {
                                     <p className="text-sm text-[#141B34]">
                                         <span className="font-semibold">{activity.user} {activity.hasButton ? activity.action : activity.action}</span>
                                     </p>
-                                    <span className="text-xs text-[#2C4AFF]">{activity.time} </span>
+                                    <span className="text-xs text-[#2C4AFF] flex-shrink-0">{activity.time} </span>
                                 </div>
                                 {activity.hasButton ? null : (activity.message && <p className="mt-1 text-sm text-[#141B34]/80">{activity.message}</p>)}
                                 {activity.hasButton && (

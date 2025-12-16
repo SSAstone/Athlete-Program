@@ -5,7 +5,7 @@ import Button from "../ui/button";
 
 export function HeroSection() {
     return (
-        <div className="relative mb-8 w-full overflow-hidden rounded-3xl bg-slate-900 text-white h-[427px]">
+        <div className="relative w-full overflow-hidden rounded-3xl bg-slate-900 text-white h-[427px]">
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/images/Fundamentals.png"
@@ -27,7 +27,7 @@ export function HeroSection() {
                     }}
                 >
                     <div className="col-span-3 flex items-end gap-4">
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[15%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[18%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Users className="h-5 w-5" />
                             </div>
@@ -42,7 +42,7 @@ export function HeroSection() {
                             </div>
                         </div>
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[25%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center gap-4 basis-[26%]">
                             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
                                 <Trophy className="h-5 w-5" />
                             </div>
@@ -53,7 +53,7 @@ export function HeroSection() {
                         </div>
 
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[30%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[28%]">
                             <div>
                                 <p className="text-xs font-medium text-[#141B34]">Consistency Score</p>
                                 <p className="text-[10px] text-[#141B34]/80">last 30 days</p>
@@ -65,7 +65,7 @@ export function HeroSection() {
                         </div>
 
 
-                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[30%]">
+                        <div className="rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between basis-[28%]">
                             <div>
                                 <p className="text-xs font-medium text-[#141B34]">Weekly Progress</p>
                             </div>
