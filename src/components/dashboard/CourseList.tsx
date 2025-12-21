@@ -41,15 +41,15 @@ export function CourseList() {
                 {courses.map((course, i) => (
                     <div
                         key={i}
-                        className="group overflow-hidden rounded-[21px] bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white"
+                        className="group overflow-hidden rounded-[21px] bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white flex-shrink-0"
                     >
                         <div className="relative aspect-video w-full overflow-hidden rounded-xl h-[128px]">
                             <Image
                                 src={course.image}
-                                width={500}
+                                width={240}
                                 height={128}
                                 alt={course.title}
-                                className="h-[128px] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                className="h-[128px] w-[240px] object-cover transition-transform duration-500 group-hover:scale-105"
                             />
                             <div className="absolute inset-0 flex items-center justify-center">
                                 <Image src="/icons/play-2.png" alt="Play" className="h-[30px] w-[30px]" width={30} height={30} />
@@ -63,13 +63,13 @@ export function CourseList() {
                                     style={{ width: `${course.progress}%` }}
                                 ></div>
                             </div>
-                            <div className="flex items-center justify-between text-sm">
+                            <div className="flex items-center justify-between text-[12px]">
                                 <div className="flex items-center gap-1">
                                     <PointBadge type={course.progress === 100 ? "success" : course.progress > 0 ? "warning" : "success"} />
                                     <span className="text-[#141B34]/80">{course.progress}% Complete</span>
                                 </div>
                                 <div className="flex items-center gap-1 text-[#141B34]/80">
-                                    <Calendar className="h-4 w-4" />
+                                    <Image src="/icons/clander.svg" alt="Play" className="h-[14px] w-[14px]" width={14} height={15} />
                                     <span>{course.dueDate}</span>
                                 </div>
                             </div>

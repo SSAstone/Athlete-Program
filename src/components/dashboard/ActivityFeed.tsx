@@ -34,7 +34,7 @@ export function ActivityFeed() {
     return (
         <div className="card pb-0">
             <div className="mb-4 flex items-center justify-between">
-                <h3 className="section-title flex items-center">
+                <h3 className="section-title flex items-center flex-shrink-0">
                     Recent Activity
                     <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
                         <span className="mx-1.5 h-1.5 w-1.5 rounded-full bg-[#F20004] animate-pulse" /> LIVE

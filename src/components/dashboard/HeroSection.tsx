@@ -32,7 +32,7 @@ export function HeroSection() {
                                 <Users className="h-5 w-5" />
                             </div>
                             <div>
-                                <p className="text-xs font-medium text-[#141B34]">Total Athletes</p>
+                                <p className="text-xs font-medium text-[#141B34] line-clamp-1">Total Athletes</p>
                                 <div className="flex items-center gap-2">
                                     <span className="text-xl font-bold text-[#141B34]">65</span>
                                     <span className="text-xs font-semibold text-green-500 flex items-center">
