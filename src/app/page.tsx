@@ -6,7 +6,7 @@ import { CoachFeedback } from "@/components/dashboard/CoachFeedback";
 import Announcements from "@/components/dashboard/Announcements";
 import { Leaderboard } from "@/components/dashboard/Leaderboard";
 
-export function Page() {
+export default function Page() {
   return (
     <main className="flex min-h-screen flex-col">
       <div className="space-y-4">
