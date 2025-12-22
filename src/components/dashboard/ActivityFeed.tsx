@@ -33,7 +33,7 @@ const activities = [
 export function ActivityFeed() {
     return (
         <div className="card pb-0">
-            <div className="mb-4 flex items-center justify-between">
+            <div className="mb-4 flex flex-col flex-wrap sm:flex-row items-start sm:items-center justify-between gap-2">
                 <h3 className="section-title flex items-center flex-shrink-0">
                     Recent Activity
                     <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
@@ -53,7 +53,7 @@ export function ActivityFeed() {
 
             <div className="">
                 {activities.map((activity, i) => (
-                    <div key={i} className="rounded-xl hover:bg-white/40 px-5 py-4">
+                    <div key={i} className="rounded-xl hover:bg-white/40 md:px-5 py-4">
                         <div className="flex items-start gap-4">
                             <div className="flex p-3 items-center justify-center rounded-full bg-white">
                                 <Image src={"/icons/vue.png"} alt="vue" width={24} height={24} />

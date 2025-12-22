@@ -30,27 +30,27 @@ const courses = [
 export function CourseList() {
     return (
         <div className="">
-            <div className="mb-4 flex items-center justify-between p-5 pb-0">
+            <div className="mb-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 p-5 pb-0">
                 <h1 className="section-title">Continue Where You Left off</h1>
                 <Button>
                     View More
                 </Button>
             </div>
 
-            <div className="flex gap-3 overflow-x-hidden pl-5">
+            <div className="flex flex-wrap xl:flex-nowrap gap-3 overflow-x-hidden pl-5 pb-2 pr-5 md:pr-0">
                 {courses.map((course, i) => (
                     <div
                         key={i}
-                        className="group rounded-[21px] bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white"
+                        className="group rounded-[21px] w-full md:w-fit bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white"
                     >
                         <div className="relative aspect-video w-full h-[128px]">
-                            <div className="w-[240px] h-[128px] rounded-xl">
+                            <div className="w-full md:w-[240px] h-[128px] rounded-xl">
                                 <Image
                                     src={course.image}
                                     width={240}
                                     height={128}
                                     alt={course.title}
-                                    className="h-[128px] w-[240px] object-cover transition-transform duration-500 group-hover:scale-105 rounded-xl"
+                                    className="h-[128px] w-full md:w-[240px] object-cover transition-transform duration-500 group-hover:scale-105 rounded-xl"
                                 />
                             </div>
                             <div className="absolute inset-0 flex items-center justify-center">

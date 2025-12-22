@@ -82,7 +82,7 @@ export function HeroSection() {
                                 icon={stat.icon}
                                 trend={stat.trend}
                                 progress={stat.progress}
-                                className={`basis-full ${stat.className}`}
+                                className={`basis-full h-full ${stat.className}`}
                             />
                         ))}
                     </div>

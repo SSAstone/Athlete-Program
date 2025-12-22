@@ -146,7 +146,7 @@ export default function Announcements() {
                             )}
                         </div>
 
-                        <div className="flex items-center justify-between">
+                        <div className="flex flex-wrap items-center justify-between">
                             <div className="flex items-center gap-1.5">
                                 {announcement.actions?.primary && (
                                     <Button className="flex items-center gap-2 rounded-[12px] bg-linear-to-b from-[#FF6565] to-[#EC4213] text-white transition-colors border-0">
@@ -155,13 +155,13 @@ export default function Announcements() {
                                     </Button>
                                 )}
                                 {announcement.actions?.secondary && (
-                                    <button className="flex items-center  rounded-[12px] bg-[#457FF326] text-[#457FF3]  px-[20px] py-[12px] gap-2 text-[10px] transition-colors border-0">
+                                    <button className="flex items-center  rounded-[12px] bg-[#457FF326] text-[#457FF3]  px-[20px] py-[12px] gap-2 text-[10px] transition-colors border-0 flex-shrink-0">
                                         <Image src="/icons/PDF.svg" alt="Play Icon" width={16} height={16} />
                                         {announcement.actions.secondary.label}
                                     </button>
                                 )}
                             </div>
-                            <div className="flex items-center gap-6">
+                            <div className="flex items-center gap-6 mt-4 md:mt-0">
                                 <div className="flex items-center gap-1 text-sm text-gray-600">
                                     <Image src="/icons/heart.svg" alt="Play Icon" width={16} height={16} />
                                     <span>{announcement.interactions.likes} Likes</span>

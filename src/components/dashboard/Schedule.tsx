@@ -50,14 +50,14 @@ export function Schedule() {
 
     return (
         <div className="card m-5 mt-0">
-            <div className="mb-4 flex items-center justify-between">
+            <div className="mb-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
                 <h2 className="section-title">Todays tasks</h2>
                 <Button>
                     View Entire Schedule
                 </Button>
             </div>
 
-            <div className="mb-5 flex gap-2">
+            <div className="mb-5 flex flex-wrap gap-2 overflow-x-auto pb-2">
                 {days.map((item) => (
                     <button
                         key={item.date}
@@ -97,8 +97,8 @@ export function Schedule() {
 
             <div className="space-y-3">
                 {tasks.map((task) => (
-                    <div key={task.id} className="grid grid-cols-3 items-center justify-between rounded-xl hover:bg-white/40 px-5 py-4">
-                        <div className="col-span-2 flex items-center gap-4">
+                    <div key={task.id} className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-0 items-start md:items-center justify-between rounded-xl hover:bg-white/40 md:px-5 py-4">
+                        <div className="md:col-span-2 flex items-center gap-4">
                             <div className="flex flex-col gap-1.5">
                                 <div className="flex items-center gap-2">
                                     <span className="text-[14px] font-medium text-[#141B34]">{task.title}</span>
@@ -119,7 +119,7 @@ export function Schedule() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-span-1 flex justify-between items-center gap-4">
+                        <div className="md:col-span-1 flex justify-between items-center gap-4">
                             <div
                                 className={`flex items-center gap-2 text-sm ${task.status.type === "complete" ? "text-green-600" : "text-gray-600"
                                     }`}

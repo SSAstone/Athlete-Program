@@ -68,7 +68,7 @@ export const Leaderboard = () => {
                 </Button>
             </div>
 
-            <div className="relative rounded-2xl bg-[#FFFFFFA8] px-8 pb-8 pt-6 h-[400px]">
+            <div className="relative rounded-2xl bg-[#FFFFFFA8] lg:px-8 px-2 pb-8 pt-6 min-h-[550px] md:min-h-[400px]">
                 <div className="absolute inset-0 z-0  rounded-2xl">
                     <Image
                         src="/images/shadow.png"
@@ -81,7 +81,7 @@ export const Leaderboard = () => {
                 <div className="mb-5 text-center relative z-50">
                     <h3 className="text-base font-medium text-[#141B34]">Jan 2025</h3>
                 </div>
-                <div className="mb-8 flex items-start justify-center gap-20">
+                <div className="mb-8 flex flex-wrap items-start justify-center gap-12 lg:gap-20">
                     {leaderboardPlayers
                         .filter((player) => player.isPodium)
                         .sort((a, b) => {
@@ -101,7 +101,7 @@ export const Leaderboard = () => {
                                     <div key={player.rank} className={`relative z-20 flex flex-col items-center justify-center py-2 px-[6px]`}>
                                         <div className={`flex flex-col items-center justify-center`}>
                                             <div
-                                                className={`relative overflow-hidden ${index === 0 ? 'rounded-[4px]' : index === 2 ? 'rounded-[4px]' : 'rounded-[8px]'}`}
+                                                className={`relative overflow-hidden ${position.imageSize} ${index === 0 ? 'rounded-[4px]' : index === 2 ? 'rounded-[4px]' : 'rounded-[8px]'}`}
                                             >
                                                 <Image
                                                     src={player.avatar || "/placeholder.svg"}

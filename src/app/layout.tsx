@@ -26,7 +26,7 @@ export default function RootLayout({
             alt="Hero Background"
             fill
             priority
-            className=" object-center opacity-60"
+            className="object-center"
           />
         </div>
         <div className="w-full max-w-[1440px] px-6 mx-auto flex flex-col min-h-screen">
