@@ -9,7 +9,7 @@ const feedbacks = [
         time: "2h ago",
         message:
             "Great progress on your strength training! 💪 Stay consistent and keep challenging yourself. You're getting stronger every day — keep pushing! 🚀",
-        rating: 4,
+        rating: 4.5,
         avatar: "/images/Coach.png",
     },
     {
@@ -27,7 +27,7 @@ const feedbacks = [
         time: "4h ago",
         message:
             "Solid improvement on your squat technique! Each rep looks more confident.",
-        rating: 6,
+        rating: 4.5,
         avatar: "/images/Coach.png",
     },
 ]

@@ -17,7 +17,7 @@ const leaderboardPlayers = [
     },
     {
         rank: 3,
-        name: "Cameron C.",
+        name: "Cameron Cameron",
         points: 231,
         avatar: "/images/a.png",
         isPodium: true,
@@ -117,7 +117,7 @@ export const Leaderboard = () => {
                                                 <h3 className="text-sm font-semibold text-[#141B34] text-center line-clamp-1">{player.name}</h3>
                                             </div>}
 
-                                            {index !== 1 && <p className={`text-center px-2 w-fit py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2 ${index === 0 ? 'silver-card !text-black' : index === 2 ? 'gold-card' : ''}`}>
+                                            {index !== 1 && <p className={`text-center px-2.5 w-fit py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2 ${index === 0 ? 'silver-card text-black!' : index === 2 ? 'gold-card' : ''}`}>
                                                 {player.points}
                                             </p>}
                                         </div>
@@ -130,8 +130,8 @@ export const Leaderboard = () => {
                                             height={52}
                                         />
                                     </div>}
-                                    {index === 1 && <div className="absolute z-30 left-1/2 -bottom-24 -translate-x-1/2 text-center">
-                                        <p className=' points-badge px-2 py-[1.5px] rounded-full text-white text-[18px] font-bold mb-1'>
+                                    {index === 1 && <div className="absolute z-30 left-1/2 -bottom-24 -translate-x-1/2 text-center flex flex-col items-center">
+                                        <p className=' points-badge px-2.5 w-fit py-[1.5px] rounded-full text-white text-[18px] font-bold mb-1'>
                                             {player.points}
                                         </p>
                                         <p className="text-[20px] italic font-bold text-[#276AEE]">{player.name}</p>

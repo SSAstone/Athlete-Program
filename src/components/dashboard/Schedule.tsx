@@ -101,7 +101,7 @@ export function Schedule() {
                             <div className="flex flex-col gap-1.5">
                                 <div className="flex items-center gap-2">
                                     <span className="text-[14px] font-medium text-[#141B34]">{task.title}</span>
-                                    <div className="text-[8px]">
+                                    <div className="text-[8px] font-medium">
                                         {task?.badge?.type === "live" ? <div className="flex items-center gap-1 bg-white text-red-600 py-[3.5px] px-3 rounded-full">
                                             <div className="bg-[#FF5151] rounded-[1.5px] h-1.5 w-1.5"></div>
                                             <p className="">

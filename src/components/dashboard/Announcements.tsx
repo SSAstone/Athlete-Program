@@ -66,7 +66,7 @@ export default function Announcements() {
                 {announcements.map((announcement, i) => (
                     <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5">
                         <div className="mb-4 flex items-start justify-between">
-                            <div className="flex items-center gap-3">
+                            <div className="flex items-center gap-2">
                                 <Image
                                     src={announcement.author.avatar || "/placeholder.svg"}
                                     alt={announcement.author.name}
@@ -75,11 +75,11 @@ export default function Announcements() {
                                     className="h-10 w-10 rounded-full object-cover"
                                 />
                                 <div>
-                                    <div className="flex items-center gap-2">
+                                    <div className="flex items-center text-base gap-1">
                                         <span className="font-semibold text-gray-900">{announcement.author.name}</span>
-                                        <span className="text-sm text-[#536471]">{announcement.author.username}</span>
+                                        <span className="text-[#536471]">{announcement.author.username}</span>
                                     </div>
-                                    <span className="text-[10px] text-[#141B3499]">{announcement.timestamp}</span>
+                                    <p className="text-[10px] text-[#141B3499] mt-1">{announcement.timestamp}</p>
                                 </div>
                             </div>
                             {i != 0 && <div className="flex items-center gap-2">

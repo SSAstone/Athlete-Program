@@ -21,7 +21,7 @@ interface StatCardProps {
 export default function StatCard({ title, value, icon, trend, progress, className = "" }: StatCardProps) {
     if (progress) {
         return (
-            <div className={`rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between ${className}`}>
+            <div className={`rounded-2xl bg-white p-4 text-slate-900 flex items-center justify-between ${className}`}>
                 <div>
                     <p className="text-xs font-medium text-[#141B34]">{title}</p>
                     {progress.subtext && <p className="text-[10px] text-[#141B34]/80 mt-1">{progress.subtext}</p>}
@@ -35,7 +35,7 @@ export default function StatCard({ title, value, icon, trend, progress, classNam
     }
 
     return (
-        <div className={`rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 ${className}`}>
+        <div className={`rounded-2xl bg-white p-4 text-slate-900 flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 ${className}`}>
             <div className="flex p-[10px] items-center justify-center rounded-full bg-white/30 backdrop-blur-md border border-white/40">
                 <Image src={icon} alt="Icon" width={16} height={16} />
             </div>
