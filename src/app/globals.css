@@ -120,7 +120,12 @@
   }
 
   .card {
-    @apply bg-white/30 p-5 rounded-2xl border border-white backdrop-blur-md;
+    background: #FFFFFF4D;
+    padding: 1.25rem;
+    border-radius: 16px;
+    backdrop-filter: blur(4.7px);
+    -webkit-backdrop-filter: blur(4.7px);
+    border: 1px solid rgba(255, 255, 255, 0.82);
   }
 
   .silver-card {

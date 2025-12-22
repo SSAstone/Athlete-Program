@@ -1,21 +1,19 @@
-import { Users, Trophy } from "lucide-react";
 import Image from "next/image";
 import StatCard from "./StatCard";
-import StreakSection from "./StreakSection";
 import Button from "../ui/button";
 
 const stats = [
     {
         title: "Total Athletes",
         value: 65,
-        icon: '/icons/athletes.svg',
+        icon: '/icons/Small_Spending.png',
         trend: { value: "+12", positive: true },
         className: "md:basis-[18%]"
     },
     {
         title: "Projected Ranking",
         value: "#5",
-        icon: '/icons/ranking.svg',
+        icon: '/icons/Small_Spending_2.png',
         className: "md:basis-[26%]"
     },
     {

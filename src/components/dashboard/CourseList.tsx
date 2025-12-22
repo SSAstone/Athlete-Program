@@ -37,7 +37,7 @@ export function CourseList() {
                 </Button>
             </div>
 
-            <div className="flex flex-wrap xl:flex-nowrap gap-3 overflow-x-hidden pl-5 pb-2 pr-5 md:pr-0">
+            <div className="flex flex-wrap min-[960px]:flex-nowrap gap-3 overflow-x-hidden pl-5 pb-2 pr-5 md:pr-0">
                 {courses.map((course, i) => (
                     <div
                         key={i}
