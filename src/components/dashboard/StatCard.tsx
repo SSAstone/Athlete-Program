@@ -1,10 +1,11 @@
 import { LucideIcon, TrendingUp } from "lucide-react";
 import CircularProgress from "./CircularProgress";
+import Image from "next/image";
 
 interface StatCardProps {
     title: string;
     value: string | number;
-    icon: LucideIcon;
+    icon: string;
     trend?: {
         value: string;
         positive: boolean;
@@ -17,7 +18,7 @@ interface StatCardProps {
     className?: string;
 }
 
-export default function StatCard({ title, value, icon: Icon, trend, progress, className = "" }: StatCardProps) {
+export default function StatCard({ title, value, icon, trend, progress, className = "" }: StatCardProps) {
     if (progress) {
         return (
             <div className={`rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex items-center justify-between ${className}`}>
@@ -35,8 +36,8 @@ export default function StatCard({ title, value, icon: Icon, trend, progress, cl
 
     return (
         <div className={`rounded-2xl bg-white p-4 text-slate-900 shadow-sm flex flex-col md:flex-row items-start md:items-center gap-2 md:gap-4 ${className}`}>
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-500">
-                <Icon className="h-5 w-5" />
+            <div className="flex p-[10px] items-center justify-center rounded-full bg-white/30 backdrop-blur-md border border-white/40">
+                <Image src={icon} alt="Icon" width={16} height={16} />
             </div>
             <div>
                 <p className="text-[12px] font-medium text-[#141B34] line-clamp-1 leading-[17px] tracking-[-0.24px]">{title}</p>

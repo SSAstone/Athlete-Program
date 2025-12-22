@@ -90,35 +90,36 @@ export const Leaderboard = () => {
                         })
                         .map((player, index) => {
                             const positions = [
-                                { order: 2, height: "h-[110px]", imageSize: "h-[110px] w-[96px]", labelHeight: "h-16" },
-                                { order: 1, height: "h-[121px]", imageSize: "h-[140px] w-[121px]", labelHeight: "h-20" },
-                                { order: 3, height: "h-[110px]", imageSize: "h-[110px] w-[96px]", labelHeight: "h-16" },
+                                { order: 2, height: "h-[112px]", imageSize: "h-[112px] w-[96px]", labelHeight: "h-16" },
+                                { order: 1, height: "h-[141px]", imageSize: "h-[141px] w-[122px]", labelHeight: "h-20" },
+                                { order: 3, height: "h-[112px]", imageSize: "h-[112px] w-[96px]", labelHeight: "h-16" },
                             ]
                             const position = positions[index]
 
                             return (
                                 <div className={`relative ${index === 0 ? "pt-12" : index === 2 ? "pt-12" : ""}`}>
-                                    <div key={player.rank} className={`relative z-20 flex flex-col items-center justify-center py-2 px-[6px] ${index === 0 ? "rank-2 rounded-[4px] " : index === 2 ? "rank-3 rounded-[4px]" : "rank-1 rounded-[8px]"}`}>
-                                        <div className={`flex flex-col items-center justify-center  p-px ${index === 0 ? 'silver-card rounded-lg' : index === 2 ? 'gold-card rounded-lg' : 'rounded-xl'}`}>
+                                    <div key={player.rank} className={`relative z-20 flex flex-col items-center justify-center py-2 px-[6px]`}>
+                                        <div className={`flex flex-col items-center justify-center`}>
                                             <div
                                                 className={`relative overflow-hidden ${index === 0 ? 'rounded-[4px]' : index === 2 ? 'rounded-[4px]' : 'rounded-[8px]'}`}
                                             >
                                                 <Image
                                                     src={player.avatar || "/placeholder.svg"}
                                                     alt={player.name}
-                                                    width={140}
-                                                    height={121}
+                                                    width={121}
+                                                    height={140}
                                                     className={`object-cover ${position.imageSize}`}
                                                 />
                                             </div>
-                                            {index !== 1 && <div className="w-[96px] py-[9px] pb-3">
+                                        </div>
+                                        <div className="absolute -bottom-17 left-1/2 -translate-x-1/2 flex flex-col items-center">
+                                            {index !== 1 && <div className="w-[96px] py-[9px] pb-2">
                                                 <h3 className="text-sm font-semibold text-[#141B34] text-center line-clamp-1">{player.name}</h3>
                                             </div>}
 
-                                            {index !== 1 && <p className={`absolute -bottom-6 left-1/2 -translate-x-1/2 text-center px-2.5 py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2 ${index === 0 ? 'silver-card !text-black' : index === 2 ? 'gold-card' : ''}`}>
+                                            {index !== 1 && <p className={`text-center px-2 w-fit py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2 ${index === 0 ? 'silver-card !text-black' : index === 2 ? 'gold-card' : ''}`}>
                                                 {player.points}
                                             </p>}
-
                                         </div>
                                     </div>
                                     {<div className={`absolute z-30 ${index === 1 ? '-right-3 -top-3' : '-right-3 top-10'}`}>
@@ -129,28 +130,40 @@ export const Leaderboard = () => {
                                             height={52}
                                         />
                                     </div>}
-                                    {index === 1 && <div className="absolute z-30 left-1/2 -bottom-28 -translate-x-1/2 text-center">
-                                        <p className=' points-badge px-2.5 py-[1.5px] rounded-full text-white text-[18px] font-bold mb-2'>
+                                    {index === 1 && <div className="absolute z-30 left-1/2 -bottom-24 -translate-x-1/2 text-center">
+                                        <p className=' points-badge px-2 py-[1.5px] rounded-full text-white text-[18px] font-bold mb-1'>
                                             {player.points}
                                         </p>
                                         <p className="text-[20px] italic font-bold text-[#276AEE]">{player.name}</p>
                                     </div>}
-                                    {index === 1 && <div className="absolute z-10 left-1/2 -bottom-12 -translate-x-1/2 h-[212px] w-[153px]">
+
+
+                                    {index === 0 && <div className="absolute z-10 left-1/2 -bottom-12 -translate-x-1/2 h-[180px] w-[116px]">
                                         <Image
-                                            src={"/images/Rectangle-2.png"}
+                                            src={"/images/rank2-bg.png"}
                                             alt={player.name}
-                                            width={153}
-                                            height={212}
-                                            className={`object-cover h-[212px] w-[153px]`}
+                                            width={116}
+                                            height={180}
+                                            className={`object-cover h-[180px] w-[116px]`}
                                         />
                                     </div>}
-                                    {index === 1 && <div className="absolute -bottom-34 left-1/2 -translate-x-1/2 h-[212px] w-[102px]">
+                                    {index === 2 && <div className="absolute z-10 left-1/2 -bottom-12 -translate-x-1/2 h-[180px] w-[116px]">
                                         <Image
-                                            src={"/images/Rectangle.png"}
+                                            src={"/images/rank3-bg.png"}
                                             alt={player.name}
-                                            width={102}
-                                            height={212}
-                                            className={`object-cover h-[212px] w-[102px]`}
+                                            width={116}
+                                            height={180}
+                                            className={`object-cover h-[180px] w-[116px]`}
+                                        />
+                                    </div>}
+
+                                    {index === 1 && <div className="absolute z-10 left-1/2 -bottom-[119px] -translate-x-1/2 h-[287px] w-[153px]">
+                                        <Image
+                                            src={"/images/rank1-bg.png"}
+                                            alt={player.name}
+                                            width={153}
+                                            height={287}
+                                            className={`object-cover h-[287px] w-[153px]`}
                                         />
                                     </div>}
                                 </div>
@@ -167,8 +180,8 @@ export const Leaderboard = () => {
                             <div className="relative">
                                 {index === 0 || index === 1 ? (
                                     <div className="">
-                                        <div className="flex items-center justify-center w-16 h-16 absolute -top-[30px]">
-                                            <div className="w-15 h-15 rotate-45 rounded-xl border-[3px] border-blue-500 overflow-hidden shadow-sm flex items-center justify-center bg-gray-200">
+                                        <div className="flex items-center justify-center w-14 h-14 absolute -top-[26px]">
+                                            <div className="w-14 h-14 rotate-45 rounded-xl border-[3px] border-blue-500 overflow-hidden shadow-sm flex items-center justify-center bg-gray-200">
                                                 <Image
                                                     src={player.avatar || "/placeholder.svg"}
                                                     alt={player.name}

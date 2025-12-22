@@ -8,20 +8,20 @@ const stats = [
     {
         title: "Total Athletes",
         value: 65,
-        icon: Users,
+        icon: '/icons/athletes.svg',
         trend: { value: "+12", positive: true },
         className: "md:basis-[18%]"
     },
     {
         title: "Projected Ranking",
         value: "#5",
-        icon: Trophy,
+        icon: '/icons/ranking.svg',
         className: "md:basis-[26%]"
     },
     {
         title: "Consistency Score",
         value: "",
-        icon: Users,
+        icon: "",
         progress: {
             percentage: 35,
             fill: "#276AEE",
@@ -32,7 +32,7 @@ const stats = [
     {
         title: "Weekly Progress",
         value: "",
-        icon: Users,
+        icon: '/icons/progress.svg',
         progress: {
             percentage: 80,
             fill: "#12D85B"

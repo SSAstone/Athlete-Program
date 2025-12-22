@@ -11,7 +11,7 @@ export default function Page() {
     <main className="flex min-h-screen flex-col">
       <div className="space-y-4">
         <HeroSection />
-        <div className="gap-4 flex items-start">
+        <div className="gap-4 flex items-start h-full">
           <div className="lg:col-span-2 space-y-4 card w-[64%] p-0">
             <CourseList />
             <Schedule />

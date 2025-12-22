@@ -4,11 +4,11 @@ import Image from "next/image";
 export function Topbar() {
     return (
         <header>
-            <div className="flex items-center w-full">
+            <div className="flex items-center w-full pb-1">
                 <div className="mx-[18px]">
                     <Image src="/icons/Asset.png" className="w-8 h-6" alt="Logo" width={100} height={100} />
                 </div>
-                <div className="flex h-16 md:h-20 items-center justify-between px-4 md:px-8 bg-none w-full">
+                <div className="flex h-16 md:h-22 items-center justify-between px-4 md:px-8 bg-none w-full">
                     <div className="hidden lg:block">
                         <h1 className="text-[16px] font-medium text-black tracking-[-0.48px] capitalize">Welcome Back, Mark</h1>
                         <div className="flex items-center gap-2 text-[16px] font-medium text-black leading-[20px] text-center mb-1 mt-[3px]">
