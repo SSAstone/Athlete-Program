@@ -78,10 +78,10 @@ export const Leaderboard = () => {
                         className="object-center  rounded-2xl"
                     />
                 </div>
-                <div className="mb-5 text-center relative z-50">
+                <div className="mb-0 md:mb-6 text-center relative z-50">
                     <h3 className="text-base font-medium text-[#141B34]">Jan 2025</h3>
                 </div>
-                <div className="mb-8 flex flex-wrap items-start justify-center gap-12 lg:gap-20">
+                <div className="mb-8 flex flex-wrap items-start justify-around gap-20 lg:gap-2">
                     {leaderboardPlayers
                         .filter((player) => player.isPodium)
                         .sort((a, b) => {

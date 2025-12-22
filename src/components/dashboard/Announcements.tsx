@@ -65,7 +65,7 @@ export default function Announcements() {
             <div className="space-y-3 px-6 pb-6">
                 {announcements.map((announcement, i) => (
                     <div key={announcement.id} className="rounded-2xl bg-white px-6 py-5">
-                        <div className="mb-4 flex items-start justify-between">
+                        <div className="mb-4 flex flex-wrap items-start justify-between">
                             <div className="flex items-center gap-2">
                                 <Image
                                     src={announcement.author.avatar || "/placeholder.svg"}

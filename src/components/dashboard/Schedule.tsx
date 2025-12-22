@@ -61,33 +61,19 @@ export function Schedule() {
                 {days.map((item) => (
                     <button
                         key={item.date}
-                        className={`flex relative flex-1 flex-col hover:bg-white items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] ${item.active ? 'bg-white shadow-[0px_4px_15.7px_0px_#B2CCFF82]' : ''}`}
+                        className={`flex min-w-[60px] relative flex-1 flex-col hover:bg-white items-center group overflow-hidden rounded-xl bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] ${item.active ? 'bg-white shadow-[0px_4px_15.7px_0px_#B2CCFF82]' : ''}`}
                     >
                         <span className="text-lg text-[#141B34]">{item.day}</span>
                         <span className="mt-0.5 text-xs text-[#141B34]/80">{item.date}</span>
                         {item.active && (
                             <div
-                                className="
-      absolute top-[10px] right-[17.715px]
-      h-[6px] w-[6px] aspect-square
-      rounded-full
-      border-t border-t-[#68B0EA]
-      bg-linear-to-b from-[#5C8FF7] to-[#276AEE]
-      shadow-[0_2px_4px_rgba(39,106,238,0.6)]
-    "
+                                className="absolute top-[10px] right-[17.715px] h-[6px] w-[6px] aspect-square rounded-full border-t border-t-[#68B0EA] bg-linear-to-b from-[#5C8FF7] to-[#276AEE] shadow-[0_2px_4px_rgba(39,106,238,0.6)]"
                             />
                         )}
 
                         {item.hasTask && !item.active && (
                             <div
-                                className="
-      absolute top-[9px] right-[13.858px]
-      h-[6px] w-[6px] aspect-square
-      rounded-full
-      border-t border-t-[#EAB468]
-      bg-linear-to-b from-[#F7E75C] to-[#CC7B1F]
-      shadow-[0_2px_4px_#EAB468]
-    "
+                                className="absolute top-[9px] right-[13.858px] h-[6px] w-[6px] aspect-square rounded-full border-t border-t-[#EAB468] bg-linear-to-b from-[#F7E75C] to-[#CC7B1F] shadow-[0_2px_4px_#EAB468]"
                             />
                         )}
 
@@ -136,7 +122,7 @@ export function Schedule() {
                                         />
                                     </svg>
                                 )}
-                                <p className="text-[12px]">{task.status.text}</p>
+                                <p className="text-[12px] line-clamp-1">{task.status.text}</p>
                             </div>
                             <Button
                                 className={`flex items-center border-0 gap-2 ${task.status.type === "complete" ? "from-[#DDDDDD] to-[#919893]" : ""}`}
