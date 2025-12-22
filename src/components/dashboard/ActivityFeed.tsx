@@ -37,7 +37,8 @@ export function ActivityFeed() {
                 <h3 className="section-title flex items-center flex-shrink-0">
                     Recent Activity
                     <span className="inline-flex items-center rounded-full text-[10px] font-bold text-[#F20004]">
-                        <span className="mx-1.5 h-1.5 w-1.5 rounded-full bg-[#F20004] animate-pulse" /> LIVE
+                        <span className="mx-1.5 h-1.5 w-1.5 rounded-full bg-[#F20004] animate-[pulse_1.5s_ease-in-out_infinite] shadow-[0_0_6px_rgba(242,0,4,0.8)]" />
+                        LIVE
                     </span>
                 </h3>
                 <div className="flex gap-[18px]">

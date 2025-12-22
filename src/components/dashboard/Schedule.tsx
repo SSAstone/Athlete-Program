@@ -65,31 +65,32 @@ export function Schedule() {
                     >
                         <span className="text-lg text-[#141B34]">{item.day}</span>
                         <span className="mt-0.5 text-xs text-[#141B34]/80">{item.date}</span>
-                        {item.active && <div className="mt-2 rounded-full" style={{
-                            borderRadius: '32px',
-                            borderTop: '0.5px solid #68B0EA',
-                            backgroundColor: '#fffff',
-                            background: 'linear-gradient(177deg, #5C8FF7 10.06%, #276AEE 62.94%)',
-                            boxShadow: '0 2px 4px 0 rgba(39, 106, 238, 0.60)',
-                            position: 'absolute',
-                            right: '17.715px',
-                            top: '10px',
-                            width: '6px',
-                            height: '6px',
-                            aspectRatio: '1/1'
-                        }}></div>}
-                        {item.hasTask && !item.active && <div className="rounded-full" style={{
-                            width: '6px',
-                            height: '6px',
-                            aspectRatio: '1/1',
-                            position: 'absolute',
-                            right: '13.858px',
-                            top: '9px',
-                            borderRadius: '4px',
-                            borderTop: '1px solid #EAB468',
-                            background: 'linear-gradient(177deg, #F7E75C 10.06%, #CC7B1F 62.94%)',
-                            boxShadow: '0 2px 4px 0 #EAB468'
-                        }}></div>}
+                        {item.active && (
+                            <div
+                                className="
+      absolute top-[10px] right-[17.715px]
+      h-[6px] w-[6px] aspect-square
+      rounded-full
+      border-t border-t-[#68B0EA]
+      bg-linear-to-b from-[#5C8FF7] to-[#276AEE]
+      shadow-[0_2px_4px_rgba(39,106,238,0.6)]
+    "
+                            />
+                        )}
+
+                        {item.hasTask && !item.active && (
+                            <div
+                                className="
+      absolute top-[9px] right-[13.858px]
+      h-[6px] w-[6px] aspect-square
+      rounded-full
+      border-t border-t-[#EAB468]
+      bg-linear-to-b from-[#F7E75C] to-[#CC7B1F]
+      shadow-[0_2px_4px_#EAB468]
+    "
+                            />
+                        )}
+
                     </button>
                 ))}
             </div>
@@ -103,7 +104,7 @@ export function Schedule() {
                                     <span className="text-[14px] font-medium text-[#141B34]">{task.title}</span>
                                     <div className="text-[8px] font-medium">
                                         {task?.badge?.type === "live" ? <div className="flex items-center gap-1 bg-white text-red-600 py-[3.5px] px-3 rounded-full">
-                                            <div className="bg-[#FF5151] rounded-[1.5px] h-1.5 w-1.5"></div>
+                                            <div className="bg-[#FF5151] rounded-[1.5px] h-1.5 w-1.5 animate-[pulse_1.5s_ease-in-out_infinite] shadow-[0_0_6px_rgba(242,0,4,0.8)]"></div>
                                             <p className="">
                                                 {task?.badge?.text}
                                             </p>
@@ -123,9 +124,9 @@ export function Schedule() {
                                 className={`flex items-center gap-2 text-sm ${task.status.type === "complete" ? "text-green-600" : "text-gray-600"
                                     }`}
                             >
-                                {task.status.type === "due" && <Calendar className="h-4 w-4" />}
+                                {task.status.type === "due" && <Image src="/icons/clander.svg" alt="Play" className="h-[14px] w-[14px]" width={14} height={15} />}
                                 {task.status.type === "time" && <Clock className="h-4 w-4" />}
-                                {task.status.type === "countdown" && <Calendar className="h-4 w-4" />}
+                                {task.status.type === "countdown" && <Image src="/icons/clander.svg" alt="Play" className="h-[14px] w-[14px]" width={14} height={15} />}
                                 {task.status.type === "complete" && (
                                     <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 20 20">
                                         <path
@@ -143,11 +144,11 @@ export function Schedule() {
                                     borderImageSource: 'linear-gradient(90deg, #CACACA 13.08%, #D8D8D8 48.25%, #CACACA 86.05%)',
                                 } : undefined}
                             >
-                                {task.action.icon === "upload" && <Upload className="h-4 w-4" />}
+                                {task.action.icon === "upload" && <Image src="/icons/upload.svg" alt="Play" className="h-[16px] w-[16px]" width={16} height={16} />}
                                 {task.action.icon === "clock" && (
                                     <Image src="/icons/notification.png" alt="Play" className="h-[16px] w-[16px]" width={16} height={16} />
                                 )}
-                                {task.action.icon === "play" && <Play className="h-3.5 w-3.5 fill-white" />}
+                                {task.action.icon === "play" && <Image src="/icons/start.svg" alt="Play" className="h-[16px] w-[16px]" width={16} height={16} />}
                                 {task.action.label}
                             </Button>
                         </div>

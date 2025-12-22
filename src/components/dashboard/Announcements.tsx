@@ -116,7 +116,7 @@ export default function Announcements() {
                             )}
 
                             {announcement.content.image && (
-                                <div className="mb-6 overflow-hidden rounded-xl">
+                                <div className="mb-6 overflow-hidden rounded-xl relative">
                                     <Image
                                         src={announcement.content.image || "/placeholder.svg"}
                                         alt="Location map"
@@ -124,11 +124,14 @@ export default function Announcements() {
                                         height={221}
                                         className="h-auto w-full object-cover"
                                     />
+                                    <div className="absolute inset-0 flex items-center justify-center">
+                                        <Image src="/icons/play-3.png" alt="Play" className="h-[44px] w-[44px]" width={44} height={44} />
+                                    </div>
                                 </div>
                             )}
 
                             {announcement.content.map && (
-                                <div className="mb-4 overflow-hidden rounded-xl">
+                                <div className="mb-4 overflow-hidden rounded-xl relative">
                                     <Image
                                         src={announcement.content.map || "/placeholder.svg"}
                                         alt="Location map"
@@ -136,6 +139,9 @@ export default function Announcements() {
                                         height={221}
                                         className="h-auto w-full object-cover"
                                     />
+                                    <div className="absolute inset-0 flex items-center justify-center">
+                                        <Image src="/icons/play-3.png" alt="Play" className="h-[44px] w-[44px]" width={44} height={44} />
+                                    </div>
                                 </div>
                             )}
                         </div>
@@ -157,11 +163,11 @@ export default function Announcements() {
                             </div>
                             <div className="flex items-center gap-6">
                                 <div className="flex items-center gap-1 text-sm text-gray-600">
-                                    <Heart className="h-5 w-5" />
+                                    <Image src="/icons/heart.svg" alt="Play Icon" width={16} height={16} />
                                     <span>{announcement.interactions.likes} Likes</span>
                                 </div>
                                 <div className="flex items-center gap-1 text-sm text-gray-600">
-                                    <MessageCircle className="h-5 w-5" />
+                                    <Image src="/icons/message.svg" alt="Play Icon" width={20} height={20} />
                                     <span>{announcement.interactions.replies} Replies</span>
                                 </div>
                             </div>
