@@ -49,7 +49,7 @@ const tasks = [
 export function Schedule() {
 
     return (
-        <div className="card">
+        <div className="card m-5 mt-0">
             <div className="mb-4 flex items-center justify-between">
                 <h2 className="section-title">Todays tasks</h2>
                 <Button>

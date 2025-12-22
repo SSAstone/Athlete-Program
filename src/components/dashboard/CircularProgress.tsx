@@ -23,8 +23,8 @@ export default function CircularProgress({ percentage, fill }: { percentage: num
                     r={normalizedRadius - 16}
                     fill="transparent"
                     stroke="#E0E0E0"
-                    strokeWidth="2"
-                    strokeDasharray="3 4"
+                    strokeWidth="3"
+                    strokeDasharray="2 6"
                     strokeLinecap="round"
                 />
 

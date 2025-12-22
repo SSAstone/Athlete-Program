@@ -11,12 +11,12 @@ export default function Page() {
     <main className="flex min-h-screen flex-col">
       <div className="space-y-4">
         <HeroSection />
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-          <div className="lg:col-span-2 space-y-4 card">
+        <div className="gap-4 flex items-start">
+          <div className="lg:col-span-2 space-y-4 card w-[64%] p-0">
             <CourseList />
             <Schedule />
           </div>
-          <div className="space-y-4">
+          <div className="space-y-4 w-[36%]">
             <ActivityFeed />
             <CoachFeedback />
           </div>

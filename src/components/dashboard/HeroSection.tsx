@@ -54,7 +54,6 @@ const weeklyData = [
 export function HeroSection() {
     return (
         <div className="relative w-full overflow-hidden rounded-3xl bg-slate-900 text-white min-h-[427px] md:h-[427px]">
-            {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/images/Fundamentals.png"
@@ -66,16 +65,10 @@ export function HeroSection() {
             </div>
 
             <div className="relative z-20 flex flex-col justify-between h-full">
-                {/* Header Title with Glass Effect */}
-                <div className="p-[28px]">
-                    <h2 className="text-4xl font-bold tracking-tight md:text-5xl backdrop-blur-sm bg-black/10 w-fit px-4 py-2 rounded-xl border border-white/10 shadow-2xl">
-                        The QB Fundamentals
-                    </h2>
-                </div>
+                <h2 className="mb-2 text-4xl font-bold tracking-tight md:text-5xl p-7">The QB Fundamentals</h2>
 
-                {/* Bottom Section: Stats and Streak */}
                 <div
-                    className="grid gap-4 grid-cols-1 md:grid-cols-4 items-end p-4 md:p-[28px] pt-0"
+                    className="grid gap-2 grid-cols-1 md:grid-cols-4 items-end p-4 md:p-7 pt-0"
                     style={{
                         background: "linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 1))"
                     }}

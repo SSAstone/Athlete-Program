@@ -21,7 +21,7 @@ export function Topbar() {
                     <div className="flex items-center gap-2 md:gap-6 ml-auto lg:ml-0">
                         <div className="relative hidden md:block w-96">
                             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-                            <input type="text" placeholder="Search" className="h-12 w-full border-none pl-10 card rounded-[0px] outline-0 text-sm placeholder:text-slate-500 focus-visible:ring-1 focus-visible:ring-blue-200" />
+                            <input type="text" placeholder="Search" className="h-16 w-full border-none pl-10 card rounded-[0px] outline-0 text-sm placeholder:text-slate-500 focus-visible:ring-1 focus-visible:ring-blue-200" />
                         </div>
 
                         <div className="w-px h-[28px] bg-[#00000021]"></div>

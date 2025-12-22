@@ -30,27 +30,29 @@ const courses = [
 export function CourseList() {
     return (
         <div className="">
-            <div className="mb-4 flex items-center justify-between">
+            <div className="mb-4 flex items-center justify-between p-5 pb-0">
                 <h1 className="section-title">Continue Where You Left off</h1>
                 <Button>
                     View More
                 </Button>
             </div>
 
-            <div className="grid gap-3 md:grid-cols-3">
+            <div className="flex gap-3 overflow-x-hidden pl-5">
                 {courses.map((course, i) => (
                     <div
                         key={i}
-                        className="group overflow-hidden rounded-[21px] bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white flex-shrink-0"
+                        className="group rounded-[21px] bg-white/40 p-4 transition-all duration-300 hover:shadow-[0px_4px_15.7px_0px_#B2CCFF82] hover:bg-white"
                     >
-                        <div className="relative aspect-video w-full overflow-hidden rounded-xl h-[128px]">
-                            <Image
-                                src={course.image}
-                                width={240}
-                                height={128}
-                                alt={course.title}
-                                className="h-[128px] w-[240px] object-cover transition-transform duration-500 group-hover:scale-105"
-                            />
+                        <div className="relative aspect-video w-full h-[128px]">
+                            <div className="w-[240px] h-[128px] rounded-xl">
+                                <Image
+                                    src={course.image}
+                                    width={240}
+                                    height={128}
+                                    alt={course.title}
+                                    className="h-[128px] w-[240px] object-cover transition-transform duration-500 group-hover:scale-105 rounded-xl"
+                                />
+                            </div>
                             <div className="absolute inset-0 flex items-center justify-center">
                                 <Image src="/icons/play-2.png" alt="Play" className="h-[30px] w-[30px]" width={30} height={30} />
                             </div>

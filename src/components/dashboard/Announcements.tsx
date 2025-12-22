@@ -77,14 +77,14 @@ export default function Announcements() {
                                 <div>
                                     <div className="flex items-center gap-2">
                                         <span className="font-semibold text-gray-900">{announcement.author.name}</span>
-                                        <span className="text-sm text-gray-500">{announcement.author.username}</span>
+                                        <span className="text-sm text-[#536471]">{announcement.author.username}</span>
                                     </div>
-                                    <span className="text-sm text-gray-500">{announcement.timestamp}</span>
+                                    <span className="text-[10px] text-[#141B3499]">{announcement.timestamp}</span>
                                 </div>
                             </div>
                             {i != 0 && <div className="flex items-center gap-2">
                                 <button className="rounded-lg p-2 hover:bg-gray-100">
-                                    <Share2 className="h-5 w-5 text-blue-600" />
+                                    <Image src="/icons/share.svg" alt="Play Icon" width={18} height={18} />
                                 </button>
                                 <button className="rounded-lg p-2 hover:bg-gray-100">
                                     <MoreVertical className="h-5 w-5 text-gray-600" />
@@ -96,10 +96,10 @@ export default function Announcements() {
                             <h3 className="mb-2 text-[20px] font-semibold text-[#0F1419]">{announcement.content.title}</h3>
 
                             {announcement.content.links && (
-                                <p className="mb-4 text-[16px] text-[#0F1419]">
+                                <p className="mb-2 text-[14px] text-[#0F1419]">
                                     {announcement.content.links.map((link: any, idx: any) => (
                                         <span key={idx}>
-                                            <a href={link.url} className="font-medium text-blue-600 hover:underline">
+                                            <a href={link.url} className="font-medium text-[#5C8FF7] hover:underline">
                                                 {link.text}
                                             </a>
                                             {idx < announcement.content.links!.length - 1 && " & "}
@@ -110,16 +110,18 @@ export default function Announcements() {
                             )}
 
                             {announcement.content.description && !announcement.content.links && (
-                                <p className="mb-4 whitespace-pre-line text-sm leading-relaxed text-gray-700">
+                                <p className="mb-2 whitespace-pre-line text-sm leading-relaxed text-[#141B34B2]">
                                     {announcement.content.description}
                                 </p>
                             )}
 
                             {announcement.content.image && (
-                                <div className="mb-4 overflow-hidden rounded-xl">
-                                    <img
+                                <div className="mb-6 overflow-hidden rounded-xl">
+                                    <Image
                                         src={announcement.content.image || "/placeholder.svg"}
-                                        alt="Live video session"
+                                        alt="Location map"
+                                        width={570}
+                                        height={221}
                                         className="h-auto w-full object-cover"
                                     />
                                 </div>
@@ -127,9 +129,11 @@ export default function Announcements() {
 
                             {announcement.content.map && (
                                 <div className="mb-4 overflow-hidden rounded-xl">
-                                    <img
+                                    <Image
                                         src={announcement.content.map || "/placeholder.svg"}
                                         alt="Location map"
+                                        width={570}
+                                        height={221}
                                         className="h-auto w-full object-cover"
                                     />
                                 </div>
@@ -140,25 +144,23 @@ export default function Announcements() {
                             <div className="flex items-center gap-3">
                                 {announcement.actions?.primary && (
                                     <Button className="flex items-center gap-2 rounded-2xl bg-linear-to-b from-[#FF6565] to-[#EC4213] text-white transition-colors border-0">
-                                        <div className="flex p-1 items-center justify-center rounded-full bg-white/20">
-                                            <Play className="h-3 w-3 fill-white" />
-                                        </div>
+                                        <Image src="/icons/play.svg" alt="Play Icon" width={16} height={16} />
                                         {announcement.actions.primary.label}
                                     </Button>
                                 )}
                                 {announcement.actions?.secondary && (
                                     <button className="flex items-center  rounded-2xl bg-[#457FF326] text-[#457FF3]  px-[20px] py-[12px] gap-2 text-[10px] transition-colors border-0">
-                                        <Calendar className="h-4 w-4" />
+                                        <Image src="/icons/PDF.svg" alt="Play Icon" width={16} height={16} />
                                         {announcement.actions.secondary.label}
                                     </button>
                                 )}
                             </div>
                             <div className="flex items-center gap-6">
-                                <div className="flex items-center gap-2 text-sm text-gray-600">
+                                <div className="flex items-center gap-1 text-sm text-gray-600">
                                     <Heart className="h-5 w-5" />
                                     <span>{announcement.interactions.likes} Likes</span>
                                 </div>
-                                <div className="flex items-center gap-2 text-sm text-gray-600">
+                                <div className="flex items-center gap-1 text-sm text-gray-600">
                                     <MessageCircle className="h-5 w-5" />
                                     <span>{announcement.interactions.replies} Replies</span>
                                 </div>
