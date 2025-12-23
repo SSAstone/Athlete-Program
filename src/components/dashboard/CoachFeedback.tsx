@@ -17,7 +17,7 @@ const feedbacks = [
         coach: "Coach Sarah",
         time: "3h ago",
         message:
-            "Your squat form is looking much better! 🏋️ Stay focused on technique each rep.",
+            "Your squat form is looking much better! 🏋️️ Stay focused on technique each rep. Keep it up—you’re building real strength! 🔥",
         rating: 4.5,
         avatar: "/images/Coach.png",
     },
@@ -26,7 +26,7 @@ const feedbacks = [
         coach: "Coach Sarah",
         time: "4h ago",
         message:
-            "Solid improvement on your squat technique! Each rep looks more confident.",
+            "Solid improvement on your squat technique! Each rep looks more confident. Keep driving forward—you’re doing great! 🚀",
         rating: 4.5,
         avatar: "/images/Coach.png",
     },
@@ -69,9 +69,9 @@ export function CoachFeedback() {
                                         )}
                                     </div>
                                 </div>
-                                <p className="mt-2 text-sm leading-relaxed text-[#141B34]/70">{feedback.message}</p>
                             </div>
                         </div>
+                        <p className="mt-2 text-sm leading-relaxed text-[#141B34]/70">{feedback.message}</p>
                     </div>
                 ))}
             </div>
