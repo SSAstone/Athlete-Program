@@ -29,7 +29,7 @@ export default function RootLayout({
             className="object-center"
           />
         </div>
-        <div className="w-full max-w-[1440px] px-6 mx-auto flex flex-col min-h-screen">
+        <div className="w-full max-w-[1440px] px-4 mx-auto flex flex-col min-h-screen">
           <Topbar />
           <div className="flex flex-1 font-sans text-slate-900 gap-x-6">
             <Sidebar />
